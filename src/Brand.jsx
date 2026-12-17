@@ -1,0 +1,1 @@
+export function Brand({subtitle='پژوهش گیاهان دارویی'}){return <a className="brand" href="./" aria-label="سبزینه، صفحه نخست"><img src="/favicon.svg" className="brand-logo" alt=""/><span>سبزینه<small>{subtitle}</small></span></a>}
